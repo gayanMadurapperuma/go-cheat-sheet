@@ -530,4 +530,4 @@ func Sum[T Number](nums []T) T { ... }
 | `Map<K, V>` | `map[K]V` |
 
 ---
-**Previous**: ← Working with Time | **Next**: Common Use Cases →
+[← Previous: Working with Time](24-working-with-time.md) | **Next**: [Common Real-World Use Cases →](26-common-use-cases.md)

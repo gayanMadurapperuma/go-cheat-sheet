@@ -575,4 +575,4 @@ func main() {
 | `express.static()` | `http.FileServer()` |
 
 ---
-**Previous**: ← Testing in Go | **Next**: JSON & Data Encoding →
+[← Previous: Testing](15-testing.md) | **Next**: [JSON & Data Encoding →](17-json-encoding.md)

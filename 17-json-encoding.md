@@ -516,4 +516,4 @@ func respondError(w http.ResponseWriter, status int, code, message string) {
 | `Date` auto-converts | Must use time.Time with RFC3339 |
 
 ---
-**Previous**: ← HTTP & Web Servers | **Next**: File I/O & OS Operations →
+[← Previous: HTTP & Web Servers](16-http-web-servers.md) | **Next**: [File I/O & OS Operations →](18-file-io-os.md)

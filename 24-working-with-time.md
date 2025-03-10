@@ -477,4 +477,4 @@ type Event struct {
 | `moment.js` | Built into stdlib |
 
 ---
-**Previous**: ← Logging & Observability | **Next**: Generics →
+[← Previous: Logging & Observability](23-logging-observability.md) | **Next**: [Generics →](25-generics.md)

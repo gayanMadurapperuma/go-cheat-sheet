@@ -538,4 +538,4 @@ client := NewClient(WithTimeout(5 * time.Second))
 ```
 
 ---
-**Previous**: ← Control Flow | **Next**: Arrays & Slices →
+[← Previous: Control Flow](04-control-flow.md) | **Next**: [Arrays & Slices →](06-arrays-slices.md)

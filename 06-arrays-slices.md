@@ -406,4 +406,4 @@ func max(s []int) int {
 6. **nil slices are valid** - Can append to nil slices
 
 ---
-**Previous**: ← Functions | **Next**: Maps →
+[← Previous: Functions](05-functions.md) | **Next**: [Maps →](07-maps.md)

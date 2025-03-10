@@ -829,4 +829,4 @@ default:
 ```
 
 ---
-**Previous**: ← Context Package | **Next**: Testing in Go →
+[← Previous: Context Package](13-context-package.md) | **Next**: [Testing →](15-testing.md)

@@ -244,4 +244,4 @@ func divide(a, b float64) (float64, error) {
 ```
 
 ---
-**Next**: Variables, Constants & Data Types →
+**Next**: [Variables, Constants & Data Types →](02-variables-types.md)

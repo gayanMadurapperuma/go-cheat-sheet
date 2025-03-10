@@ -861,4 +861,4 @@ func main() {
 | **Background Workers** | Goroutines, graceful shutdown patterns |
 
 ---
-**Previous**: ← Generics | **Complete Series** 🎉
+[← Previous: Generics](25-generics.md)

@@ -532,4 +532,4 @@ func main() {
 ```
 
 ---
-**Previous**: ← Methods & Interfaces | **Next**: Goroutines & Concurrency →
+[← Previous: Methods & Interfaces](10-methods-interfaces.md) | **Next**: [Goroutines & Concurrency →](12-goroutines-concurrency.md)

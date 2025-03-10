@@ -315,4 +315,4 @@ a, b = b, a
 ```
 
 ---
-**Previous**: ← Variables & Types | **Next**: Control Flow →
+[← Previous: Variables, Constants & Data Types](02-variables-types.md) | **Next**: [Control Flow →](04-control-flow.md)

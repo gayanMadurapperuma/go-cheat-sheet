@@ -553,4 +553,4 @@ func main() {
 ```
 
 ---
-**Previous**: ← Maps | **Next**: Pointers →
+[← Previous: Maps](07-maps.md) | **Next**: [Pointers →](09-pointers.md)

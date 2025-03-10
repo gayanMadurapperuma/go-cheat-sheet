@@ -531,4 +531,4 @@ defer resp.Body.Close()
 ```
 
 ---
-**Previous**: ← Goroutines & Concurrency | **Next**: Advanced Concurrency Patterns →
+[← Previous: Goroutines & Concurrency](12-goroutines-concurrency.md) | **Next**: [Advanced Concurrency Patterns →](14-advanced-concurrency.md)

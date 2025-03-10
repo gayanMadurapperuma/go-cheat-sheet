@@ -534,4 +534,4 @@ func writeFileAtomic(path string, data []byte) error {
 | `child_process.exec()` | `exec.Command()` |
 
 ---
-**Previous**: ← JSON & Encoding | **Next**: Database Access →
+[← Previous: JSON & Data Encoding](17-json-encoding.md) | **Next**: [Database Access →](19-database-access.md)

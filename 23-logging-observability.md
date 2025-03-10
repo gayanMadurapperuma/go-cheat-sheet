@@ -528,4 +528,4 @@ if rand.Float64() < 0.01 {  // 1% sampling
 ```
 
 ---
-**Previous**: ← CLI Applications | **Next**: Working with Time →
+[← Previous: CLI Applications](22-cli-applications.md) | **Next**: [Working with Time →](24-working-with-time.md)

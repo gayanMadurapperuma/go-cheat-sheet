@@ -584,4 +584,4 @@ process(x)  // Process outside lock
 ```
 
 ---
-**Previous**: ← Error Handling | **Next**: Channels (Deep Dive) →
+[← Previous: Error Handling](11-error-handling.md) | **Next**: [Context Package →](13-context-package.md)

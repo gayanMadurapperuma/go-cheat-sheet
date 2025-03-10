@@ -522,4 +522,4 @@ func main() {
 ```
 
 ---
-**Previous**: ← Pointers | **Next**: Error Handling →
+[← Previous: Pointers](09-pointers.md) | **Next**: [Error Handling →](11-error-handling.md)

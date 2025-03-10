@@ -454,4 +454,4 @@ json.Unmarshal(jsonBytes, &person)
 7. **Keys must be comparable** - No slices, maps, or functions as keys
 
 ---
-**Previous**: ← Arrays & Slices | **Next**: Structs →
+[← Previous: Arrays & Slices](06-arrays-slices.md) | **Next**: [Structs →](08-structs.md)

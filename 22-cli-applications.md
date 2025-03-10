@@ -687,4 +687,4 @@ func main() {
 ```
 
 ---
-**Previous**: ← Building REST APIs | **Next**: Logging & Observability →
+[← Previous: Building REST APIs](21-building-rest-apis.md) | **Next**: [Logging & Observability →](23-logging-observability.md)

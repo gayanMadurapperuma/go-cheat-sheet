@@ -684,4 +684,4 @@ docker-run:
 8. **Structured Logging**: Use slog or similar
 
 ---
-**Previous**: ← Database Access | **Next**: Building REST APIs →
+[← Previous: Database Access](19-database-access.md) | **Next**: [Building REST APIs →](21-building-rest-apis.md)

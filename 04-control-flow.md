@@ -464,4 +464,4 @@ for {
 ```
 
 ---
-**Previous**: ← Operators | **Next**: Functions →
+[← Previous: Operators](03-operators.md) | **Next**: [Functions →](05-functions.md)

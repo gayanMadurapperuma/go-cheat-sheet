@@ -773,4 +773,4 @@ curl -X DELETE http://localhost:8080/api/v1/books/1
 ```
 
 ---
-**Previous**: ← Project Architecture | **Next**: CLI Applications →
+[← Previous: Project Architecture](20-project-architecture.md) | **Next**: [CLI Applications →](22-cli-applications.md)

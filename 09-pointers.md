@@ -453,4 +453,4 @@ func (t *Type) M()   // Pointer receiver (modify)
 ```
 
 ---
-**Previous**: ← Structs | **Next**: Methods & Interfaces →
+[← Previous: Structs](08-structs.md) | **Next**: [Methods & Interfaces →](10-methods-interfaces.md)

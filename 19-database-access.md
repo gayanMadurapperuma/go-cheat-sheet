@@ -571,4 +571,4 @@ func main() {
 | Connection pooling automatic | Pool configured via `SetMax*` |
 
 ---
-**Previous**: ← File I/O & OS | **Next**: Project Architecture →
+[← Previous: File I/O & OS Operations](18-file-io-os.md) | **Next**: [Project Architecture →](20-project-architecture.md)

@@ -355,4 +355,4 @@ func checkType(i interface{}) {
 | Template literal | `fmt.Sprintf()` | String formatting |
 
 ---
-**Previous**: ← Introduction & Setup | **Next**: Operators →
+[← Previous: Introduction & Setup](01-introduction-setup.md) | **Next**: [Operators →](03-operators.md)

@@ -685,4 +685,4 @@ go test -fuzz=FuzzReverse -fuzztime=30s
 | Coverage: `--coverage` | `go test -cover` |
 
 ---
-**Previous**: ← Advanced Concurrency | **Next**: HTTP & Web Servers →
+[← Previous: Advanced Concurrency Patterns](14-advanced-concurrency.md) | **Next**: [HTTP & Web Servers →](16-http-web-servers.md)
